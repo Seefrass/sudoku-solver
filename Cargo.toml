@@ -1,0 +1,11 @@
+[package]
+name = "sudoku_solver"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+regex = "1.12.3"
+sat = "0.1.0"
+
+[features]
+extra = []
